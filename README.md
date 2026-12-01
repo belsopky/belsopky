@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:000000,20:0d1117,40:161b22,60:1b2330,80:1d5a4f,100:2ea043&text=HaQtor&fontColor=ffffff&fontSize=90&fontAlignY=38&desc=THINK.%20HACK.%20SECURE.&descAlignY=58&descAlign=50&animation=fadeIn"/>
   
-
 <br>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=2800&pause=900&color=F85149&center=true&vCenter=true&width=900&height=45&lines=HaQtor+%7C+Bassam+Elsopky;Offensive+Security+Researcher;Bug+Bounty+Hunter+%7C+Web+App+Pentester;Breaking+Systems+to+Understand+Them"/>
