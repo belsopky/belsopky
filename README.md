@@ -252,3 +252,5 @@ I don't just study vulnerabilities... I hunt them, document them, and teach othe
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:238636,50:161b22,100:0d1117&section=footer&text=THINK.%20HACK.%20SECURE.&fontColor=ffffff&fontSize=22&fontAlignY=75&animation=fadeIn"/>
 
 </div>
+
+[![belsopky's GitHub stats](https://gitshine.com/card/belsopky)](https://gitshine.com/stats/belsopky)
