@@ -1,2 +1,0 @@
-Additional co-authored feature for achievement tracking.
-Co-Authored-By: Belsopky <belsopky@example.com>

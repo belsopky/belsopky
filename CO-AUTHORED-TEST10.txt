@@ -1,2 +1,0 @@
-Tenth co-authored feature block - BRONZE MILESTONE.
-Co-Authored-By: Belsopky <belsopky@example.com>

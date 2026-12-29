@@ -1,2 +1,0 @@
-Pair Extraordinaire progress PR #1 - co-authored pattern demonstration
-Co-Authored-By: Belsopky <belsopky@example.com>
